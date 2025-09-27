@@ -1,0 +1,17 @@
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Infrastructure.deps.json
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Infrastructure.runtimeconfig.json
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Infrastructure.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Infrastructure.pdb
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Core.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\bin\Debug\net8.0\ProductivityFlow.Core.pdb
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.AssemblyInfo.cs
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\Producti.FD1BA023.Up2Date
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\refint\ProductivityFlow.Infrastructure.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.pdb
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ProductivityFlow.Infrastructure.genruntimeconfig.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Infrastructure\obj\Debug\net8.0\ref\ProductivityFlow.Infrastructure.dll

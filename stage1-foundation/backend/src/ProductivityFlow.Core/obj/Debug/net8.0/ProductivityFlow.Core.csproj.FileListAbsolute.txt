@@ -1,0 +1,11 @@
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\bin\Debug\net8.0\ProductivityFlow.Core.deps.json
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\bin\Debug\net8.0\ProductivityFlow.Core.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\bin\Debug\net8.0\ProductivityFlow.Core.pdb
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.AssemblyInfoInputs.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.AssemblyInfo.cs
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.csproj.CoreCompileInputs.cache
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\refint\ProductivityFlow.Core.dll
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ProductivityFlow.Core.pdb
+D:\Projects\Full Stack (React)\productivity-evolution\stage1-foundation\backend\src\ProductivityFlow.Core\obj\Debug\net8.0\ref\ProductivityFlow.Core.dll

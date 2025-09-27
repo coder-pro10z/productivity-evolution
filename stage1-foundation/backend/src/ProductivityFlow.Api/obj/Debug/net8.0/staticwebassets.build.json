@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "wWKkBSPn8O9zszIX962sT0iweZi8PhmRihBh5giHVxc=",
+  "Source": "ProductivityFlow.Api",
+  "BasePath": "_content/ProductivityFlow.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
